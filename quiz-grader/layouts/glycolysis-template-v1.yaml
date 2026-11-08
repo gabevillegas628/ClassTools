@@ -1,0 +1,43 @@
+# Layout: glycolysis quiz (all three versions share this page; only the stars differ).
+# Boxes are [x, y, w, h] as fractions of the page (0-1), measured from the blank sample PDF.
+# Boxes may overlap: an enzyme blank sits inside its step's cofactor region, and the
+# model is told which part of the crop to read.
+# Cofactor arrows on this form curve out from the top ("in") and end in an arrowhead
+# at the bottom ("out").
+layout: glycolysis-template-v1
+page: { size: letter }
+slots:
+  - { id: name,  type: identity, ref: student.name,  box: [0.04, 0.010, 0.50, 0.055] }
+  - { id: netid, type: identity, ref: student.netid, box: [0.62, 0.010, 0.37, 0.055] }
+
+  # Left column, steps 1-5
+  - { id: s1_enzyme,    type: text,         ref: step.1.enzyme,    box: [0.10, 0.126, 0.385, 0.060] }
+  - { id: s1_cofactors, type: cofactor_set, ref: step.1.cofactors, in_end: top, box: [0.10, 0.095, 0.385, 0.141] }
+  - { id: s2_enzyme,    type: text,         ref: step.2.enzyme,    box: [0.10, 0.309, 0.385, 0.060] }
+  - { id: s3_enzyme,    type: text,         ref: step.3.enzyme,    box: [0.10, 0.495, 0.385, 0.060] }
+  - { id: s3_cofactors, type: cofactor_set, ref: step.3.cofactors, in_end: top, box: [0.10, 0.455, 0.385, 0.141] }
+  - { id: s4_enzyme,    type: text,         ref: step.4.enzyme,    box: [0.10, 0.669, 0.385, 0.060] }
+  - { id: s5_enzyme,    type: text,         ref: step.5.enzyme,    box: [0.10, 0.893, 0.300, 0.065] }
+
+  # Right column, steps 6-10
+  - { id: s6_enzyme,     type: text,         ref: step.6.enzyme,     box: [0.55, 0.101, 0.445, 0.060] }
+  - { id: s6_cofactors,  type: cofactor_set, ref: step.6.cofactors,  in_end: top, box: [0.55, 0.064, 0.445, 0.136] }
+  - { id: s7_enzyme,     type: text,         ref: step.7.enzyme,     box: [0.55, 0.284, 0.445, 0.060] }
+  - { id: s7_cofactors,  type: cofactor_set, ref: step.7.cofactors,  in_end: top, box: [0.55, 0.244, 0.445, 0.143] }
+  - { id: s8_enzyme,     type: text,         ref: step.8.enzyme,     box: [0.55, 0.463, 0.445, 0.060] }
+  - { id: s9_enzyme,     type: text,         ref: step.9.enzyme,     box: [0.55, 0.637, 0.445, 0.060] }
+  - { id: s9_cofactors,  type: cofactor_set, ref: step.9.cofactors,  in_end: top, box: [0.55, 0.618, 0.445, 0.118] }
+  - { id: s10_enzyme,    type: text,         ref: step.10.enzyme,    box: [0.55, 0.815, 0.445, 0.060] }
+  - { id: s10_cofactors, type: cofactor_set, ref: step.10.cofactors, in_end: top, box: [0.55, 0.789, 0.445, 0.138] }
+
+  # Structures, drawn in the gaps between arrows
+  - { id: int_g6p,      type: structure, ref: intermediate.g6p,      box: [0.03, 0.207, 0.45, 0.104] }
+  - { id: int_f6p,      type: structure, ref: intermediate.f6p,      box: [0.03, 0.386, 0.45, 0.100] }
+  - { id: int_f16bp,    type: structure, ref: intermediate.f16bp,    box: [0.03, 0.571, 0.45, 0.100] }
+  - { id: int_dhap,     type: structure, ref: intermediate.dhap,     box: [0.01, 0.815, 0.21, 0.100] }
+  - { id: int_gap,      type: structure, ref: intermediate.gap,      box: [0.25, 0.815, 0.235, 0.100] }
+  - { id: int_bpg13,    type: structure, ref: intermediate.bpg13,    box: [0.53, 0.180, 0.465, 0.090] }
+  - { id: int_pg3,      type: structure, ref: intermediate.pg3,      box: [0.53, 0.362, 0.465, 0.095] }
+  - { id: int_pg2,      type: structure, ref: intermediate.pg2,      box: [0.53, 0.535, 0.465, 0.100] }
+  - { id: int_pep,      type: structure, ref: intermediate.pep,      box: [0.53, 0.712, 0.465, 0.100] }
+  - { id: int_pyruvate, type: structure, ref: intermediate.pyruvate, box: [0.53, 0.893, 0.465, 0.100] }

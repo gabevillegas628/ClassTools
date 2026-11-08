@@ -1,0 +1,6 @@
+# Never commit answer keys, filled-in quizzes, rosters or grades: this repo is public.
+private/
+*.pdf
+hand-grades*.csv
+quiz-grader-results*
+quiz-grader-report*
