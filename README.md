@@ -6,6 +6,8 @@ Small single-page tools for teaching, served with GitHub Pages at https://tools.
 |---|---|
 | Exam Room Clock | `/exam-clock/` |
 | Practical Station Timer | `/practical-timer/` |
+| Scantron Grader | https://gabevillegas628.github.io/scantron_grader/ (own repo) |
+| Molecule Drawer | https://gabevillegas628.github.io/molecule_drawer/ (own repo) |
 
 Each tool is one self-contained `index.html` with no build step. To add a tool, make a new folder with an `index.html` and add a link to it on the root `index.html`.
 
